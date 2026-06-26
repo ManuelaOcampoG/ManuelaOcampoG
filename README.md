@@ -15,7 +15,7 @@
 - **Seguridad:** Kali Linux (básico), Wireshark
 
 ## 📚 Actualmente aprendiendo
-- Ciberseguridad ofensiva y defensiva
+- Ciberseguridad
 - Inglés (nivel B1 en progreso)
 
 ## 📫 Contacto
